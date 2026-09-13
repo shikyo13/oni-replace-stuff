@@ -5,7 +5,7 @@ namespace ReplaceStuff.Config
 {
     [JsonObject(MemberSerialization.OptIn)]
     [ConfigFile("ReplaceStuff.json", false, true)]
-    [ModInfo("https://github.com/shikyo13/ONIMods/tree/master/ReplaceStuff")]
+    [ModInfo("https://github.com/shikyo13/oni-replace-stuff")]
     [RestartRequired]
     public sealed class ReplaceStuffOptions : SingletonOptions<ReplaceStuffOptions>
     {
